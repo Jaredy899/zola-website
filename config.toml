@@ -1,0 +1,36 @@
+# The URL the site will be built for
+base_url = "https://jaredcervantes.com"
+
+# The site title and description
+title = "Jared Cervantes"
+description = "Personal website of Jared Cervantes"
+
+# The default language
+default_language = "en"
+
+# Whether to automatically compile all Sass files in the sass directory
+compile_sass = true
+
+# Whether to build a search index
+build_search_index = false
+
+# Whether to generate a feed
+generate_feeds = false
+
+# When set to "true", the generated HTML files are minified.
+minify_html = false
+
+# The taxonomies to be rendered
+taxonomies = []
+
+[markdown]
+# Whether smart punctuation is enabled
+smart_punctuation = true
+
+# Syntax highlighting
+[markdown.highlighting]
+theme = "Dracula"
+
+[extra]
+# Custom variables
+author = "Jared Cervantes"
